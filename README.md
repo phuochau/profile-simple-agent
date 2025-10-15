@@ -1,5 +1,5 @@
 # PROFILE SIMPLE AGENT
-This is a simple demo from one of the demo in The Complete Agentic AI Engineering Course (2025) of Ed Donner (I recommend this course). In the course, the same demo was written in Python, so now I would like to develop in NodeJS.
+This is a simple demo for Profile Agent which will read my Linkedin information and answer any your questions about me.
 
 ## DEMO
 [https://huggingface.co/spaces/hauvo/hau-vo-chatbot-nodejs](https://huggingface.co/spaces/hauvo/hau-vo-chatbot-nodejs)
